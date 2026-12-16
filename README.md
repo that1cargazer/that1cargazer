@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:06B6D4&height=230&section=header&text=Sanju&fontSize=65&fontAlignY=37&fontColor=ffffff&desc=Computer%20Science%20%7C%20VIT%20Vellore%20%7C%20Class%20of%202029&descAlignY=58&descSize=18" width="100%" alt="Sanju - Computer Science Undergraduate" />
@@ -127,4 +126,3 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:06B6D4&height=110&section=footer" width="100%" />
 
 </div>
-```
