@@ -37,8 +37,8 @@ This GitHub is my open workshop for shipping web experiences, creative tooling, 
   <tr>
     <td width="33.3%" valign="top">
       <h3><a href="https://github.com/that1cargazer/sanju-studio">Sanju Studio</a></h3>
-      <p><b>Personal Portfolio &amp; Design Engineering Site</b></p>
-      <p>Zero-dependency editorial portfolio featuring a pointer-reactive 4-domain canvas, <code>G</code> Design Spec Grid inspector, <code>Ctrl+K</code> command palette, live Glyphloom preview, and a 60 Hz gyro stabilizer.</p>
+      <p><b>Personal Portfolio Website</b></p>
+      <p>Clean, zero-dependency editorial portfolio showcasing selected builds, architecture breakdowns, personal notebook, and contact — crafted with Fraunces, Plus Jakarta Sans, and modern CSS.</p>
       <p>
         <a href="https://that1cargazer.github.io/sanju-studio/">Live Site</a> &middot;
         <a href="https://github.com/that1cargazer/sanju-studio">Source</a>
